@@ -25,3 +25,7 @@ Local routines are missed if the Mac is asleep or offline at run time. Keep it a
 - Upgrade routines pinned to older models where sensible.
 - Look for routines that are switched off by mistake.
 - Routines that ask for input every run are templates, not timed jobs.
+
+## Built with
+
+Researched and written with Claude Code using **Claude Sonnet 5.5** (Anthropic).
